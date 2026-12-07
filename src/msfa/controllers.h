@@ -103,6 +103,7 @@ public:
         amp_mod = 0;
         pitch_mod = 0;
         eg_mod = 0;
+        core = NULL;
     }
 
     void refresh() {
